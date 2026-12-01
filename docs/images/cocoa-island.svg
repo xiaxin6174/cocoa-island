@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-label="Map of Cocoa Island: the Square, Rabbot the AI bot, Warehouse 7, the Pinecone Daily, Owl Hall and the two party quarters">
+<rect width="1200" height="780" fill="#a8d8e6"/>
+<path d="M80 210 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M150 640 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M1080 160 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M1110 600 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M60 450 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M1000 720 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M330 740 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M760 60 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#8fc8da" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M210 300 C 220 170, 420 110, 600 118 C 790 110, 1000 150, 1030 300 C 1070 420, 1010 600, 860 650 C 720 700, 520 712, 370 668 C 230 630, 160 520, 175 420 C 180 360, 195 330, 210 300 Z" fill="#f2dfb8" stroke="#e2c995" stroke-width="3" transform="translate(600 410) scale(1.05) translate(-600 -410)"/>
+<path d="M210 300 C 220 170, 420 110, 600 118 C 790 110, 1000 150, 1030 300 C 1070 420, 1010 600, 860 650 C 720 700, 520 712, 370 668 C 230 630, 160 520, 175 420 C 180 360, 195 330, 210 300 Z" fill="#c9e4a6" stroke="#a9cf86" stroke-width="2"/>
+<path d="M600 405 C 560 330, 560 270, 585 225" fill="none" stroke="#ead7ae" stroke-width="14" stroke-linecap="round"/>
+<path d="M600 405 C 560 330, 560 270, 585 225" fill="none" stroke="#f6e8c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M600 405 C 470 400, 400 390, 330 370" fill="none" stroke="#ead7ae" stroke-width="14" stroke-linecap="round"/>
+<path d="M600 405 C 470 400, 400 390, 330 370" fill="none" stroke="#f6e8c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M600 405 C 720 380, 800 330, 840 285" fill="none" stroke="#ead7ae" stroke-width="14" stroke-linecap="round"/>
+<path d="M600 405 C 720 380, 800 330, 840 285" fill="none" stroke="#f6e8c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M600 405 C 700 430, 820 450, 905 455" fill="none" stroke="#ead7ae" stroke-width="14" stroke-linecap="round"/>
+<path d="M600 405 C 700 430, 820 450, 905 455" fill="none" stroke="#f6e8c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M600 405 C 600 480, 600 540, 610 585" fill="none" stroke="#ead7ae" stroke-width="14" stroke-linecap="round"/>
+<path d="M600 405 C 600 480, 600 540, 610 585" fill="none" stroke="#f6e8c8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<rect x="252" y="255" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="255" cy="251" r="17" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="249" cy="246" r="5.949999999999999" fill="#d6ebb9" opacity="0.7"/>
+<rect x="297" y="225" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="300" cy="221" r="13" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="294" cy="216" r="4.55" fill="#d6ebb9" opacity="0.7"/>
+<rect x="447" y="170" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="450" cy="166" r="15" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="444" cy="161" r="5.25" fill="#d6ebb9" opacity="0.7"/>
+<rect x="717" y="165" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="720" cy="161" r="14" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="714" cy="156" r="4.8999999999999995" fill="#d6ebb9" opacity="0.7"/>
+<rect x="982" y="330" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="985" cy="326" r="15" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="979" cy="321" r="5.25" fill="#d6ebb9" opacity="0.7"/>
+<rect x="967" y="560" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="970" cy="556" r="16" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="964" cy="551" r="5.6" fill="#d6ebb9" opacity="0.7"/>
+<rect x="417" y="610" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="420" cy="606" r="15" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="414" cy="601" r="5.25" fill="#d6ebb9" opacity="0.7"/>
+<rect x="467" y="640" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="470" cy="636" r="12" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="464" cy="631" r="4.199999999999999" fill="#d6ebb9" opacity="0.7"/>
+<rect x="767" y="640" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="770" cy="636" r="14" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="764" cy="631" r="4.8999999999999995" fill="#d6ebb9" opacity="0.7"/>
+<rect x="697" y="290" width="6" height="12" fill="#8a5a3b"/>
+<circle cx="700" cy="286" r="12" fill="#b3d68c" stroke="#7fae5c" stroke-width="1.5"/>
+<circle cx="694" cy="281" r="4.199999999999999" fill="#d6ebb9" opacity="0.7"/>
+<rect x="533" y="178" width="104" height="58" rx="4" fill="#f4ece0" stroke="#3a2a20" stroke-width="1.8"/>
+<path d="M545 178 Q585 122 625 178 Z" fill="#9b6b4a" stroke="#3a2a20" stroke-width="1.8"/>
+<rect x="547" y="186" width="8" height="44" fill="#e3d6c3" stroke="#3a2a20" stroke-width="1"/>
+<rect x="569" y="186" width="8" height="44" fill="#e3d6c3" stroke="#3a2a20" stroke-width="1"/>
+<rect x="593" y="186" width="8" height="44" fill="#e3d6c3" stroke="#3a2a20" stroke-width="1"/>
+<rect x="615" y="186" width="8" height="44" fill="#e3d6c3" stroke="#3a2a20" stroke-width="1"/>
+<circle cx="578" cy="156" r="5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1.2"/>
+<circle cx="592" cy="156" r="5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1.2"/>
+<path d="M583 162 L585 166 L587 162 Z" fill="#d99a3a"/>
+<text x="585" y="256" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >Owl Hall</text>
+<text x="585" y="274" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6f5a49" text-anchor="middle" font-style="italic" >the mayor (Dark Chocolate)</text>
+<rect x="253.0" y="330.0" width="44.0" height="30.0" rx="3" fill="#d9b99a" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M247.0 330.0 L275 306.0 L303.0 330.0 Z" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="269.0" y="344.0" width="12.0" height="16.0" rx="2" fill="#5a3522"/>
+<rect x="285.0" y="336.0" width="9.0" height="8.0" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="320.2" y="303.0" width="39.6" height="27.0" rx="3" fill="#d9b99a" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M314.8 303.0 L340 281.4 L365.2 303.0 Z" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="334.6" y="315.6" width="10.8" height="14.4" rx="2" fill="#5a3522"/>
+<rect x="349.0" y="308.4" width="8.1" height="7.2" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="308.0" y="380.0" width="44.0" height="30.0" rx="3" fill="#d9b99a" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M302.0 380.0 L330 356.0 L358.0 380.0 Z" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="324.0" y="394.0" width="12.0" height="16.0" rx="2" fill="#5a3522"/>
+<rect x="340.0" y="386.0" width="9.0" height="8.0" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="376.3" y="354.5" width="37.4" height="25.5" rx="3" fill="#d9b99a" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M371.2 354.5 L395 334.1 L418.8 354.5 Z" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="389.9" y="366.4" width="10.2" height="13.6" rx="2" fill="#5a3522"/>
+<rect x="403.5" y="359.6" width="7.6499999999999995" height="6.8" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<text x="330" y="448" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >Dark Chocolate Quarter</text>
+<ellipse cx="250" cy="470" rx="26" ry="14" fill="#7a5236" stroke="#3a2a20" stroke-width="1.5"/>
+<ellipse cx="250" cy="474" rx="14" ry="8" fill="#3b2416"/>
+<text x="250" y="500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6f5a49" text-anchor="middle" font-style="italic" >Bramble's burrow</text>
+<rect x="860.2" y="443.0" width="39.6" height="27.0" rx="3" fill="#fbf3e4" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M854.8000000000001 443.0 L880 421.4 L905.1999999999999 443.0 Z" fill="#efdcbc" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="874.6" y="455.6" width="10.8" height="14.4" rx="2" fill="#b08a68"/>
+<rect x="889.0" y="448.4" width="8.1" height="7.2" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="918.0" y="415.0" width="44.0" height="30.0" rx="3" fill="#fbf3e4" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M912.0 415.0 L940 391.0 L968.0 415.0 Z" fill="#efdcbc" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="934.0" y="429.0" width="12.0" height="16.0" rx="2" fill="#b08a68"/>
+<rect x="950.0" y="421.0" width="9.0" height="8.0" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="909.1" y="481.5" width="41.8" height="28.5" rx="3" fill="#fbf3e4" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M903.4 481.5 L930 458.7 L956.6 481.5 Z" fill="#efdcbc" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="924.3" y="494.8" width="11.399999999999999" height="15.2" rx="2" fill="#b08a68"/>
+<rect x="939.5" y="487.2" width="8.549999999999999" height="7.6" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<rect x="972.4" y="466.0" width="35.2" height="24.0" rx="3" fill="#fbf3e4" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M967.6 466.0 L990 446.8 L1012.4 466.0 Z" fill="#efdcbc" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="985.2" y="477.2" width="9.600000000000001" height="12.8" rx="2" fill="#b08a68"/>
+<rect x="998.0" y="470.8" width="7.2" height="6.4" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<text x="935" y="548" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >White Chocolate Quarter</text>
+<rect x="820.5" y="244.5" width="55.0" height="37.5" rx="3" fill="#e9eef2" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M813.0 244.5 L848 214.5 L883.0 244.5 Z" fill="#7d93a5" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="840.5" y="262.0" width="15.0" height="20.0" rx="2" fill="#5c6f80"/>
+<rect x="860.5" y="252.0" width="11.25" height="10.0" rx="1.5" fill="#fff6d8" stroke="#3a2a20" stroke-width="1"/>
+<line x1="808" y1="212" x2="808" y2="252" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M808 212 h22 l-6 6 l6 6 h-22 Z" fill="#c95b3c" stroke="#3a2a20" stroke-width="1"/>
+<text x="848" y="306" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >The Pinecone Daily</text>
+<text x="848" y="324" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6f5a49" text-anchor="middle" font-style="italic" >Pip the hedgehog, photographer</text>
+<rect x="550" y="566" width="124" height="62" rx="3" fill="#c98e5c" stroke="#3a2a20" stroke-width="1.8"/>
+<path d="M540 566 L612 526 L684 566 Z" fill="#8f5a35" stroke="#3a2a20" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="588" y="586" width="48" height="42" fill="#7a4a2c" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M588 586 L636 628 M636 586 L588 628" stroke="#a8724a" stroke-width="2"/>
+<circle cx="612" cy="552" r="13" fill="#fbf3e4" stroke="#3a2a20" stroke-width="1.5"/>
+<text x="612" y="558" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a2a20" text-anchor="middle" >7</text>
+<ellipse cx="696" cy="614" rx="13" ry="10" fill="#d8b48a" stroke="#3a2a20" stroke-width="1.2"/>
+<ellipse cx="716" cy="620" rx="13" ry="10" fill="#d8b48a" stroke="#3a2a20" stroke-width="1.2"/>
+<ellipse cx="706" cy="600" rx="13" ry="10" fill="#d8b48a" stroke="#3a2a20" stroke-width="1.2"/>
+<text x="728" y="584" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#6f5a49" text-anchor="middle" font-style="italic" >z</text>
+<text x="740" y="572" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#6f5a49" text-anchor="middle" font-style="italic" >z</text>
+<text x="754" y="558" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#6f5a49" text-anchor="middle" font-style="italic" >Z</text>
+<text x="612" y="650" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >Warehouse 7</text>
+<ellipse cx="600" cy="405" rx="78" ry="46" fill="#f3e6c9" stroke="#d6bf91" stroke-width="2.5"/>
+<ellipse cx="600" cy="405" rx="58" ry="32" fill="none" stroke="#e3cfa3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="570" y="369" width="60" height="38" rx="3" fill="#a77651" stroke="#3a2a20" stroke-width="1.5"/>
+<rect x="578" y="374" width="13" height="12" fill="#fff" stroke="#3a2a20" stroke-width="0.8" transform="rotate(-6 584 380)"/>
+<rect x="596" y="376" width="13" height="12" fill="#ffe7a8" stroke="#3a2a20" stroke-width="0.8" transform="rotate(4 602 382)"/>
+<rect x="613" y="373" width="13" height="12" fill="#fff" stroke="#3a2a20" stroke-width="0.8" transform="rotate(-3 619 379)"/>
+<rect x="582" y="390" width="13" height="12" fill="#ffd9cf" stroke="#3a2a20" stroke-width="0.8" transform="rotate(5 588 396)"/>
+<rect x="602" y="392" width="13" height="12" fill="#fff" stroke="#3a2a20" stroke-width="0.8" transform="rotate(-4 608 398)"/>
+<rect x="617" y="389" width="13" height="12" fill="#dff0ff" stroke="#3a2a20" stroke-width="0.8" transform="rotate(3 623 395)"/>
+<rect x="597" y="407" width="6" height="16" fill="#7a4a2c"/>
+<text x="600" y="471" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >The Square</text>
+<text x="600" y="489" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6f5a49" text-anchor="middle" font-style="italic" >everyone posts here</text>
+<circle cx="738" cy="424" r="44" fill="#ffd36e" opacity="0.33"/>
+<line x1="738" y1="410" x2="738" y2="380" stroke="#3a2a20" stroke-width="1.8"/>
+<circle cx="738" cy="377" r="5" fill="#ffd36e" stroke="#3a2a20" stroke-width="1.2"/>
+<ellipse cx="725" cy="388" rx="8" ry="23" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.6" transform="rotate(-14 725 402)"/>
+<ellipse cx="725" cy="388" rx="3.5" ry="15" fill="#e9a79f" transform="rotate(-14 725 402)"/>
+<ellipse cx="751" cy="388" rx="8" ry="23" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.6" transform="rotate(14 751 402)"/>
+<ellipse cx="751" cy="388" rx="3.5" ry="15" fill="#e9a79f" transform="rotate(14 751 402)"/>
+<circle cx="738" cy="432" r="25" fill="#6b3d24" stroke="#3a2a20" stroke-width="1.8"/>
+<path d="M717 420 q5 -9 10 -2 q5 -8 11 -1 q6 -8 11 -1 q5 -7 9 3" fill="none" stroke="#9a6440" stroke-width="3" stroke-linecap="round"/>
+<rect x="722" y="426" width="32" height="14" rx="7" fill="#1f130c"/>
+<circle cx="731" cy="433" r="2.8" fill="#8be0ff"/>
+<circle cx="745" cy="433" r="2.8" fill="#8be0ff"/>
+<path d="M735 444 L741 444 L738 447 Z" fill="#e9a79f"/>
+<path d="M730 444 L718 442" stroke="#c99a78" stroke-width="1"/>
+<path d="M746 444 L758 442" stroke="#c99a78" stroke-width="1"/>
+<path d="M730 448 L718 446" stroke="#c99a78" stroke-width="1"/>
+<path d="M746 448 L758 446" stroke="#c99a78" stroke-width="1"/>
+<text x="738" y="478" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3a2a20" text-anchor="middle" >Rabbot</text>
+<text x="738" y="496" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6f5a49" text-anchor="middle" font-style="italic" >the Square's AI bot</text>
+<path d="M466 318 L560 362 L486 318 Z" fill="#ffffff" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="452" y="286" width="180" height="32" rx="12" fill="#ffffff" stroke="#3a2a20" stroke-width="1.5"/>
+<rect x="465" y="315" width="22" height="6" fill="#ffffff"/>
+<text x="542.0" y="308" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3a2a20" text-anchor="middle" >@Rabbot is this true??</text>
+<path d="M784 370 L762 392 L804 370 Z" fill="#ffffff" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="770" y="338" width="212" height="32" rx="12" fill="#ffffff" stroke="#3a2a20" stroke-width="1.5"/>
+<rect x="783" y="367" width="22" height="6" fill="#ffffff"/>
+<text x="876.0" y="360" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3a2a20" text-anchor="middle" >@Rabbot what happened here?</text>
+<path d="M164 540 L236 506 L184 540 Z" fill="#fde3d4" stroke="#3a2a20" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="150" y="540" width="254" height="50" rx="12" fill="#fde3d4" stroke="#3a2a20" stroke-width="1.5"/>
+<rect x="163" y="537" width="22" height="6" fill="#fde3d4"/>
+<text x="277.0" y="562" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#3a2a20" text-anchor="middle" >“That's an OLD photo — from the</text>
+<text x="277.0" y="580" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#3a2a20" text-anchor="middle" >Great Snowstorm three years ago!”</text>
+<g transform="rotate(5 848 650)">
+<rect x="778" y="590" width="150" height="126" rx="3" fill="#ffffff" stroke="#3a2a20" stroke-width="1.5"/>
+<rect x="788" y="600" width="130" height="80" fill="#5d4130"/>
+<ellipse cx="812" cy="662" rx="16" ry="8" fill="#b88a5c"/>
+<ellipse cx="808" cy="654" rx="8" ry="6" fill="#d98f4e"/>
+<path d="M816 654 q12 -14 4 -22" fill="none" stroke="#d98f4e" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="840" cy="668" rx="16" ry="8" fill="#b88a5c"/>
+<ellipse cx="836" cy="660" rx="8" ry="6" fill="#d98f4e"/>
+<path d="M844 660 q12 -14 4 -22" fill="none" stroke="#d98f4e" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="868" cy="660" rx="16" ry="8" fill="#b88a5c"/>
+<ellipse cx="864" cy="652" rx="8" ry="6" fill="#d98f4e"/>
+<path d="M872 652 q12 -14 4 -22" fill="none" stroke="#d98f4e" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="894" cy="668" rx="16" ry="8" fill="#b88a5c"/>
+<ellipse cx="890" cy="660" rx="8" ry="6" fill="#d98f4e"/>
+<path d="M898 660 q12 -14 4 -22" fill="none" stroke="#d98f4e" stroke-width="5" stroke-linecap="round"/>
+<text x="853" y="700" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="600" fill="#3a2a20" text-anchor="middle" font-style="italic" >3 a.m., Warehouse 7</text>
+</g>
+<text x="46" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#3a2416" text-anchor="start" >Cocoa Island</text>
+<text x="48" y="98" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#2f4b57" text-anchor="start" >50 small animals · 2 chocolate parties · 1 AI bot · 1 photo, 2 stories about it</text>
+<circle cx="1110" cy="690" r="26" fill="#f7f2e6" stroke="#3a2a20" stroke-width="1.5"/>
+<path d="M1110 670 L1116 690 L1110 710 L1104 690 Z" fill="#c95b3c" stroke="#3a2a20" stroke-width="1"/>
+<text x="1110" y="659" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3a2a20" text-anchor="middle" >N</text>
+</svg>
