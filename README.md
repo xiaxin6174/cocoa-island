@@ -8,7 +8,7 @@ Same story, same crowd — once without the bot, once with it. Compare what the 
 [![tests](https://github.com/xiaxin6174/cocoa-island/actions/workflows/ci.yml/badge.svg)](https://github.com/xiaxin6174/cocoa-island/actions/workflows/ci.yml)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Dry run: no API key needed](https://img.shields.io/badge/dry%20run-no%20API%20key%20needed-orange)
+![Models: any OpenAI-compatible API](https://img.shields.io/badge/models-any%20OpenAI--compatible%20API-orange)
 
 [What it's for](#what-its-for) · [Quickstart](#quickstart) · [How it works](#how-it-works) · [What you get](#what-you-get) · [Your own experiment](#run-your-own-experiment) · [Methods](docs/METHODS.md)
 
