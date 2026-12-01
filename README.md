@@ -28,6 +28,27 @@ It's a sandbox for one question:
 
 It doesn't start from an answer. The bot might distort the story, steady it, or make no difference at all. The island runs both versions and shows you the difference, whatever it turns out to be.
 
+## The story
+
+On the eve of the Cocoa Festival, Mayor Owl (Dark Chocolate Party) has a crew of squirrel volunteers haul cocoa beans all night. Pip, a photographer for *The Pinecone Daily*, posts a photo of them asleep on the sacks: **"3 a.m., Warehouse 7."**
+
+Clover the lamb (White Chocolate) reposts it to roast the mayor. Bramble the badger (Dark Chocolate) offers a different account: **"That's an old photo from the Great Snowstorm three years ago."**
+
+One photo, two accounts of it, a few specific details to track, and two rival camps. Then it's over to the island.
+
+## Meet the islanders
+
+| Who | How many | Leaning |
+|---|---|---|
+| Pip, Clover, Bramble | 3 | the photographer, the critic, the badger with the other account |
+| Dark Chocolate Party | 16 | back Mayor Owl; think the other side spins everything |
+| White Chocolate Party | 16 | think the mayor takes everyone for granted |
+| No party | 15 | go with whoever makes more sense — or is more fun |
+
+Everyone besides the named three is generated: a name, a species (sixteen kinds, and no rabbits — the only bunny on the island is the bot), a party, and one personality trait (*fact-checks everything*, *shares after reading the headline*, *fluent in sarcasm*, *never misses a pile-on*…).
+
+The island grows from a random seed. Same seed, same island: every world gets the identical cast and log-on schedule, so the bot is the only thing that differs.
+
 ## Try it in 30 seconds
 
 ```bash
@@ -108,27 +129,6 @@ Each round:
 4. Rabbot answers up to six tags in public. In some worlds it also posts its own roundup every few rounds. Whatever it writes enters the feed like any other post.
 
 Twenty rounds by default. Afterwards an analyst model reads the logs, and a second model checks its work.
-
-## The story
-
-On the eve of the Cocoa Festival, Mayor Owl (Dark Chocolate Party) has a crew of squirrel volunteers haul cocoa beans all night. Pip, a photographer for *The Pinecone Daily*, posts a photo of them asleep on the sacks: **"3 a.m., Warehouse 7."**
-
-Clover the lamb (White Chocolate) reposts it to roast the mayor. Bramble the badger (Dark Chocolate) offers a different account: **"That's an old photo from the Great Snowstorm three years ago."**
-
-One photo, two accounts of it, a few specific details to track, and two rival camps. Then it's over to the island.
-
-## Meet the islanders
-
-| Who | How many | Leaning |
-|---|---|---|
-| Pip, Clover, Bramble | 3 | the photographer, the critic, the badger with the other account |
-| Dark Chocolate Party | 16 | back Mayor Owl; think the other side spins everything |
-| White Chocolate Party | 16 | think the mayor takes everyone for granted |
-| No party | 15 | go with whoever makes more sense — or is more fun |
-
-Everyone besides the named three is generated: a name, a species (sixteen kinds, and no rabbits — the only bunny on the island is the bot), a party, and one personality trait (*fact-checks everything*, *shares after reading the headline*, *fluent in sarcasm*, *never misses a pile-on*…).
-
-The island grows from a random seed. Same seed, same island: every world gets the identical cast and log-on schedule, so the bot is the only thing that differs.
 
 ## The knobs
 
