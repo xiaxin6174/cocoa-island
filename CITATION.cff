@@ -6,9 +6,8 @@ date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/xiaxin6174/cocoa-island"
 authors:
-  - family-names: "<Family name>"
-    given-names: "<Given name>"
-    affiliation: "<Institution>"
+  - family-names: "Xia"
+    given-names: "Xin"
 keywords:
   - computational social science
   - communication
