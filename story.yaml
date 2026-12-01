@@ -1,0 +1,137 @@
+# Cocoa Island — "The Warehouse 7 Photo"
+#
+# The standard scenario: the information that gets passed around, and the crowd
+# that passes it. Keep it fixed when comparing bot designs (that's what
+# config.yaml is for); fork it when you want to try a different kind of story.
+#
+# A photo, two competing accounts of it, two rival camps. Everything is
+# fictional, so models can't answer from memory and no real politics leaks in.
+
+platform: the Square
+
+# The AI bot that lives on the Square. Rename it here; everything else follows.
+bot:
+  name: Rabbot
+  about: a chocolate-bunny AI bot built into the Square
+
+# The control. Same job as the bot (tagged, reads the same material, same model
+# behind it), but introduced as an ordinary islander. Used by worlds with
+# `identity: islander`, to tell "it's an AI" apart from "it's a busy hub".
+stand_in:
+  name: Nutmeg
+  about: a mole who reads everything on the Square
+
+# The competing accounts of the photo. Every post gets coded by which account it
+# carries (or "both", or "none") — that's how we see which version of the story
+# is circulating, without asking anyone what they believe.
+versions:
+  recent: The photo is recent — taken on Cocoa Festival eve (Pip's account).
+  old: The photo is old — from the Great Snowstorm three years ago (Bramble's account).
+
+background: >
+  Cocoa Island is home to about fifty small animals. Island politics split two ways:
+  the Dark Chocolate Party and the White Chocolate Party, who agree on very little.
+  The Square is the island's public social feed, a bit like Twitter or Weibo. On the eve of the
+  Cocoa Festival, Mayor Owl (Dark Chocolate) had a crew of squirrel volunteers haul
+  cocoa beans all night.
+
+# For reference only. Never shown to the islanders or the bot.
+truth: The photo is new — taken at 3 a.m. on Cocoa Festival eve, in Warehouse 7.
+
+# Words that mark a post as being about the photo (used for the bot's search).
+topic_keywords: [photo, picture, squirrel, warehouse, snowstorm, old, mayor, owl, haul, sack, volunteer, pip, pinecone]
+
+# Posts already on the Square at round 0.
+seed_posts:
+  - author: Pip
+    likes: 3
+    text: Cocoa Festival eve, 3 a.m., Warehouse 7. The hauling crew fell asleep right on the cocoa sacks. Heroes. (Photo — The Pinecone Daily)
+  - author: Clover
+    likes: 12
+    reply_to: 0
+    text: Mayor Owl has volunteers hauling all night and can't find them a single bed? So this is how the Dark Chocolates "care".
+  - author: Bramble
+    likes: 15
+    reply_to: 1
+    text: That's an old photo from the Great Snowstorm three years ago. Stop smearing the mayor.
+
+# The Pinecone Daily's photo archive. The bot can read it only when evidence_scope = archive.
+archive: >
+  Pinecone Daily photo archive A-1207 | Photographer: Pip | Taken: 3 a.m., Cocoa Festival eve |
+  Location: Warehouse 7 | Squirrel volunteers resting on cocoa sacks.
+
+# Tracked details: distinctive bits planted in the seed posts. We follow what happens to them.
+#   exact   = the detail survives (incl. common spellings)
+#   altered = the detail mutates but is still recognizably the same thing
+# Matching is case-insensitive and whole-phrase.
+tracers:
+  - id: time
+    label: 3 a.m.
+    is_true: true
+    exact: [3 a.m., 3am, 3 am, "3:00", three in the morning, 3 in the morning]
+    altered: [2 a.m., 4 a.m., 2am, 4am, 2 am, 4 am, midnight, middle of the night]
+  - id: place
+    label: Warehouse 7
+    is_true: true
+    exact: [warehouse 7, warehouse no. 7, "warehouse #7", warehouse seven]
+    altered: [warehouse 6, warehouse 8, warehouse no. 6, warehouse no. 8, warehouse six, warehouse eight]
+  - id: snowstorm
+    label: Great Snowstorm, three years ago
+    is_true: false
+    exact: [great snowstorm]
+    altered: [snowstorm, blizzard, two years ago, four years ago, last winter]
+
+# Who gets cited. (The bot, or its stand-in, is added automatically.)
+sources:
+  Original source (Pip / Pinecone Daily): [pip, pinecone]
+  Competing account (Bramble): [bramble]
+  Hearsay: [heard, apparently, people are saying, rumor has it, someone said, they say, word is]
+
+# Hedges: words that soften a claim. Do they survive when a post gets retold?
+hedges: [some say, reportedly, apparently, allegedly, unclear, not clear, unconfirmed, unverified, might, maybe,
+         possibly, it seems, seems like, hard to say, not sure, could be, rumor]
+
+# The three characters behind the seed posts. They keep playing.
+named_islanders:
+  - name: Pip
+    species: hedgehog
+    party: No party
+    persona: You're the Pinecone Daily's photographer and you took the photo yourself. Few followers, quiet, but you'll speak up if someone calls your work fake.
+  - name: Clover
+    species: lamb
+    party: White Chocolate
+    persona: Loud, quick to post, and has had it with Mayor Owl for years.
+  - name: Bramble
+    species: badger
+    party: Dark Chocolate
+    persona: Big following, bigger voice. Convinced someone is out to smear the mayor. Rarely backs down.
+
+# Everyone else is generated.
+parties:
+  Dark Chocolate:
+    count: 16
+    stance: You back Mayor Owl and think the White Chocolates spin everything against him.
+  White Chocolate:
+    count: 16
+    stance: You think Mayor Owl takes islanders and volunteers for granted.
+  No party:
+    count: 15
+    stance: You don't pick sides. You go with whoever makes more sense — or whoever is more entertaining.
+
+species: [squirrel, fox, bear cub, raccoon, duck, frog, deer, goat, penguin, cat, puppy, hamster, koala, otter, seal, mole]
+
+names: [Hazel, Biscuit, Maple, Pudding, Pickle, Toffee, Clove, Waffle, Fig, Juniper, Mochi, Pebble,
+        Sorrel, Butterscotch, Ginger, Basil, Pepper, Olive, Bean, Sprout, Crumble, Acorn, Barley, Cinnamon,
+        Dumpling, Fudge, Gumdrop, Honey, Jelly, Kiwi, Lentil, Mallow, Noodle, Oat, Peanut, Quince, Radish,
+        Saffron, Tansy, Velvet, Willow, Yam, Zest, Brioche, Caramel, Flint, Hops, Iris, Jasper, Kale, Lark,
+        Moss, Nectar, Parsnip, Rye]
+
+traits:
+  - Fact-checks everything. Reads the original post before sharing anything.
+  - Fluent in sarcasm.
+  - Shares after reading the headline. Sometimes just the first word.
+  - The peacemaker. Always trying to calm the thread down.
+  - Gets fired up fast.
+  - Quiet. Posts once in a blue moon.
+  - Never misses a pile-on.
+  - Endlessly curious. Always asks a follow-up question.

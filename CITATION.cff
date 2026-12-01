@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Cocoa Island in your research, please cite it as below."
+title: "Cocoa Island: a sandbox for studying how AI bots change information on social media"
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/xiaxin6174/cocoa-island"
+authors:
+  - family-names: "<Family name>"
+    given-names: "<Given name>"
+    affiliation: "<Institution>"
+keywords:
+  - computational social science
+  - communication
+  - generative agent-based modeling
+  - AI bots
+  - information diffusion
+  - transmission chains

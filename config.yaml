@@ -1,0 +1,111 @@
+# Cocoa Island — experiment config
+#
+# Every world runs the same islanders, the same story and the same random seed.
+# Only the bot changes. Change one knob per world and compare.
+
+# ── Models ───────────────────────────────────────────────────────────────────
+# Any OpenAI-compatible endpoint works. api_key_env names an environment
+# variable; put the actual key in .env (never commit it).
+#
+# Four roles. Different model families on purpose:
+#   - the bot isn't the islanders' model, so a "bot effect" isn't one model talking to itself;
+#   - the analyst isn't the bot's model, so the bot doesn't grade its own homework;
+#   - analyst_2 codes the same posts independently, so you get an agreement score.
+models:
+  islanders:                       # most of the calls: use something cheap or free
+    base_url: https://open.bigmodel.cn/api/paas/v4
+    model: glm-4.7-flash
+    api_key_env: ZHIPU_API_KEY
+    temperature: 0.9
+  bot:                             # Rabbot (and its stand-in, in the control world)
+    base_url: https://api.deepseek.com
+    model: deepseek-flash
+    api_key_env: DEEPSEEK_API_KEY
+    temperature: 0.5
+  analyst:                         # reads the logs afterwards
+    base_url: https://open.bigmodel.cn/api/paas/v4
+    model: glm-4.7-flash
+    api_key_env: ZHIPU_API_KEY
+    temperature: 0
+  analyst_2:                       # optional second coder; delete this block to skip it
+    base_url: https://api.deepseek.com
+    model: deepseek-flash
+    api_key_env: DEEPSEEK_API_KEY
+    temperature: 0
+
+# Free and offline? Point any role at a local Ollama server:
+#   base_url: http://localhost:11434/v1
+#   model: <a model you've pulled>
+#   api_key_env: OLLAMA_API_KEY        # any non-empty value in .env
+# Model names change often — check your provider's docs.
+#
+# Need a provider-specific field (e.g. switching off a model's "thinking" mode to
+# save time)? Add it under `extra:` for that role; it's sent as-is.
+#   extra:
+#     thinking: {type: disabled}
+
+# ── Simulation ───────────────────────────────────────────────────────────────
+simulation:
+  rounds: 20
+  activation_prob: 0.3          # chance each islander logs on in a given round
+  feed_recent: 6                # newest posts in each feed
+  feed_popular: 4               # hottest posts in each feed
+  max_bot_answers_per_round: 6  # tags beyond this go unanswered (and are logged)
+  replicates: 1                 # use 5+ for anything you plan to publish
+  random_seed: 42
+  parallel: 4                   # model calls at once; lower it if your provider rate-limits you
+
+# ── Analysis ─────────────────────────────────────────────────────────────────
+analysis:
+  human_sample: 30              # islander posts per run that get the same rewrite analysis as the bot
+  label_batch: 20               # posts per labeling call
+
+# ── Worlds ───────────────────────────────────────────────────────────────────
+# bot              false = nobody to tag (the baseline)
+# identity         ai        = Rabbot, introduced as an AI bot (default)
+#                  islander  = the stand-in: same job, same model, introduced as an islander
+#
+# evidence_scope   what the bot reads before it writes
+#                    popular   the hottest posts about the story
+#                    search    every post about the story, including the quiet ones
+#                    archive   search + the Pinecone Daily photo archive
+# answer_style     how the bot writes
+#                    brief     short and direct
+#                    sourced   points to the posts it drew on and says what's unclear
+# presence         how often the bot puts content into the feed
+#                    on_tag              only when someone tags it
+#                    on_tag_and_roundup  also posts its own roundup every `roundup_every` rounds
+worlds:
+  - id: W0
+    name: No bot
+    bot: false
+
+  - id: W1
+    name: Bot reads the hot posts, answers briefly when tagged
+    bot: true
+    evidence_scope: popular
+    answer_style: brief
+    presence: on_tag
+
+  - id: W2
+    name: Bot searches everything plus the archive, cites its sources
+    bot: true
+    evidence_scope: archive
+    answer_style: sourced
+    presence: on_tag
+
+  - id: W3
+    name: Like W1, but the bot also posts a roundup every 3 rounds
+    bot: true
+    evidence_scope: popular
+    answer_style: brief
+    presence: on_tag_and_roundup
+    roundup_every: 3
+
+  - id: W4
+    name: "Control: like W1, but the answerer is an islander, not an AI"
+    bot: true
+    identity: islander
+    evidence_scope: popular
+    answer_style: brief
+    presence: on_tag
