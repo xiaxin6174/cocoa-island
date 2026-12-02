@@ -18,21 +18,21 @@ Same story, same crowd — once without the bot, once with it. Compare what the 
 
 ## What is this?
 
-Cocoa Island is a social network run entirely by language models — a research sandbox dressed up as a cozy island.
+Cocoa Island is a tiny social network where every account is run by a language model.
 
-- 🦔 **50 LLM islanders.** Each one is a model playing an animal with its own party and personality. They read one shared feed, then post, repost, reply, like and argue.
-- 🐰 **Rabbot, an LLM bot.** Like the AI bots now built into real platforms: anyone can tag it under a post, and it reads the feed and replies in public. You decide what it reads, how it writes and how often it posts.
-- 🔍 **An analyst model.** After the run, it goes through the logs: what the bot rewrote, whether its additions spread, and whether it ended up reading its own words.
+Fifty of them are islanders: a hedgehog with a camera, a badger who never backs down, a squirrel who shares after reading only the headline. Each has a party, a personality and a feed to scroll. One account is different. Rabbot is an AI bot that lives on the platform. Tag it under a post and it reads the feed and answers in public, the way AI bots now do on real social media.
 
-None of it is scripted. Every agent is a live model call through any OpenAI-compatible API — DeepSeek, Zhipu GLM, a local Ollama model, or whatever you plug in.
+You wire them all up to whatever model you like (DeepSeek, Zhipu GLM, a local model through Ollama, anything that speaks the OpenAI API), drop one story into the feed, and let the island talk.
 
-You drop one story into the feed and let the island run. Then you rewind and run **the exact same island** again — same agents, same personalities, same log-on times — with the bot, without it, or with a differently designed bot. Every post and every model input is logged, so you can see what the story turned into, and trace how it got there.
+Then the fun part. The island runs as five parallel worlds, with the same animals, the same personalities and the same moment each one logs on. One world has no bot at all. In three of them, Rabbot is built a little differently: it reads different things, writes differently, or shows up more often. In the last, its job goes to an ordinary islander, so you can tell whether it's the AI that matters or just the attention.
 
-It's a sandbox for one question:
+When the run is over, an analyst model reads every log and lines the worlds up side by side. What did Rabbot change when it retold the story? Did the island pick up its words? Did those words find their way back to Rabbot, with nobody remembering where they came from?
+
+All of it is built around one question:
 
 > **When an AI bot joins a social platform, what happens to a piece of information as people pass it around — and how is that different from when only people pass it on?**
 
-It doesn't start from an answer. The bot might distort the story, steady it, or make no difference at all. The island runs both versions and shows you the difference, whatever it turns out to be.
+The bot might distort the story, steady it, or make no difference at all. The island runs every version and shows you the difference, whatever it turns out to be.
 
 ## The story
 
