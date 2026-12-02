@@ -18,9 +18,15 @@ Same story, same crowd — once without the bot, once with it. Compare what the 
 
 ## What is this?
 
-Cocoa Island is a tiny social network where every user is a language model playing a small animal — and one account is an AI bot you can tag, like the bots now built into real platforms.
+Cocoa Island is a social network run entirely by language models — a research sandbox dressed up as a cozy island.
 
-You drop one story into the feed. For twenty rounds the islanders read it, repost it, argue about it and retell it. Then you rewind and run **the exact same island** again — same animals, same personalities, same moments they log on — but with the bot. Or with a different bot. Then you compare.
+- 🦔 **50 LLM islanders.** Each one is a model playing an animal with its own party and personality. They read one shared feed, then post, repost, reply, like and argue.
+- 🐰 **Rabbot, an LLM bot.** Like the AI bots now built into real platforms: anyone can tag it under a post, and it reads the feed and replies in public. You decide what it reads, how it writes and how often it posts.
+- 🔍 **An analyst model.** After the run, it goes through the logs: what the bot rewrote, whether its additions spread, and whether it ended up reading its own words.
+
+None of it is scripted. Every agent is a live model call through any OpenAI-compatible API — DeepSeek, Zhipu GLM, a local Ollama model, or whatever you plug in.
+
+You drop one story into the feed and let the island run. Then you rewind and run **the exact same island** again — same agents, same personalities, same log-on times — with the bot, without it, or with a differently designed bot. Every post and every model input is logged, so you can see what the story turned into, and trace how it got there.
 
 It's a sandbox for one question:
 
@@ -45,7 +51,7 @@ One photo, two accounts of it, a few specific details to track, and two rival ca
 | White Chocolate Party | 16 | think the mayor takes everyone for granted |
 | No party | 15 | go with whoever makes more sense — or is more fun |
 
-Everyone besides the named three is generated: a name, a species (sixteen kinds, and no rabbits — the only bunny on the island is the bot), a party, and one personality trait (*fact-checks everything*, *shares after reading the headline*, *fluent in sarcasm*, *never misses a pile-on*…).
+Everyone besides the named three is generated: a name, a species (sixteen kinds), a party, and one personality trait (*fact-checks everything*, *shares after reading the headline*, *fluent in sarcasm*, *never misses a pile-on*…).
 
 The island grows from a random seed. Same seed, same island: every world gets the identical cast and log-on schedule, so the bot is the only thing that differs.
 
@@ -86,8 +92,6 @@ So the island is built for:
 It isn't built to forecast real-world effect sizes, or to study persuasion and belief.
 
 ## What we watch
-
-Not what anyone believes. What's on the feed.
 
 | | The question | How the island answers it |
 |---|---|---|
